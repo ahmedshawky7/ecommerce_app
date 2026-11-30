@@ -3,9 +3,6 @@
 A production-grade, full-stack e-commerce platform built with **Spring Boot 4 (Java 17)** and **React 18 + TypeScript**, engineered for transactional concurrency, financial integrity, real-time WebSocket updates, bilingual RTL/LTR support, and full Docker containerization.
 
 <p align="center">
-  <a href="https://ecommerceapp-production-5c76.up.railway.app/swagger-ui.html">
-    <img src="https://img.shields.io/badge/API%20Docs-Swagger%20UI-2563EB?style=for-the-badge" alt="Swagger UI"/>
-  </a>
   <img src="https://img.shields.io/badge/Backend%20Tests-27%20Passing-059669?style=for-the-badge" alt="27 Backend Tests Passing"/>
   <a href="https://github.com/ahmedshawky7/ecommerce_app">
     <img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github" alt="GitHub Repository"/>
